@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64">
+  <defs>
+    <pattern id="gmg" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E2DDD3" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1000" height="64" fill="#F6F4EE"/>
+  <rect x="0" y="0" width="1000" height="64" fill="url(#gmg)"/>
+  <rect x="1" y="1" width="998" height="62" fill="none" stroke="#19191C" stroke-width="2"/>
+
+  <rect x="31" y="21" width="290" height="28" fill="#19191C"/>
+  <rect x="27" y="17" width="290" height="28" fill="#19191C" stroke="#19191C" stroke-width="1.8"/>
+  <text x="40" y="35" font-family="'Space Mono', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#FBBF24">
+    [02] VISUAL SHOWCASE
+  </text>
+  <rect x="325" y="17" width="12" height="28" fill="#4F46E5" stroke="#19191C" stroke-width="1.8"/>
+  <text x="970" y="35" text-anchor="end" font-family="'Space Mono', ui-monospace, monospace" font-size="10" letter-spacing="1" fill="#5A5A62">
+    VIEW 01–05 // ACTUAL APPLICATION CAPTURES
+  </text>
+</svg>

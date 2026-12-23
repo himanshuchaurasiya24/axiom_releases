@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="206" viewBox="0 0 1000 206">
+  <defs>
+    <pattern id="pmg" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E2DDD3" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="206" fill="#F6F4EE"/>
+  <rect x="0" y="0" width="1000" height="206" fill="url(#pmg)"/>
+  <rect x="1" y="1" width="998" height="204" fill="none" stroke="#19191C" stroke-width="2"/>
+
+  <!-- Section Title Plate -->
+  <rect x="31" y="23" width="388" height="28" fill="#19191C"/>
+  <rect x="27" y="19" width="388" height="28" fill="#4F46E5" stroke="#19191C" stroke-width="1.8"/>
+  <text x="40" y="37" font-family="'Space Mono', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#FAF8F5">
+    [06] PLATFORMS &amp; VERIFICATION
+  </text>
+  <rect x="423" y="19" width="12" height="28" fill="#FBBF24" stroke="#19191C" stroke-width="1.8"/>
+  <text x="970" y="37" text-anchor="end" font-family="'Space Mono', ui-monospace, monospace" font-size="10" letter-spacing="1" fill="#5A5A62">
+    SEC 06 // OFFICIAL BUILDS ONLY
+  </text>
+
+  <!-- 5 OS Cards -->
+  <g transform="translate(27, 64)" font-family="'Space Mono', ui-monospace, monospace">
+    <rect x="3" y="3" width="176" height="58" fill="#19191C"/>
+    <rect x="0" y="0" width="176" height="58" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="176" height="10" fill="#4F46E5"/>
+    <text x="88" y="33" text-anchor="middle" font-size="12" font-weight="700" fill="#19191C">ANDROID</text>
+    <text x="88" y="48" text-anchor="middle" font-size="9" fill="#5A5A62">APK / MOBILE</text>
+
+    <rect x="194" y="3" width="176" height="58" fill="#19191C"/>
+    <rect x="191" y="0" width="176" height="58" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="191" y="0" width="176" height="10" fill="#19191C"/>
+    <text x="279" y="33" text-anchor="middle" font-size="12" font-weight="700" fill="#19191C">iOS</text>
+    <text x="279" y="48" text-anchor="middle" font-size="9" fill="#5A5A62">MOBILE VAULT</text>
+
+    <rect x="385" y="3" width="176" height="58" fill="#19191C"/>
+    <rect x="382" y="0" width="176" height="58" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="382" y="0" width="176" height="10" fill="#FBBF24"/>
+    <text x="470" y="33" text-anchor="middle" font-size="12" font-weight="700" fill="#19191C">WINDOWS</text>
+    <text x="470" y="48" text-anchor="middle" font-size="9" fill="#5A5A62">x64 INSTALLER</text>
+
+    <rect x="576" y="3" width="176" height="58" fill="#19191C"/>
+    <rect x="573" y="0" width="176" height="58" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="573" y="0" width="176" height="10" fill="#19191C"/>
+    <text x="661" y="33" text-anchor="middle" font-size="12" font-weight="700" fill="#19191C">macOS</text>
+    <text x="661" y="48" text-anchor="middle" font-size="9" fill="#5A5A62">DESKTOP CLIENT</text>
+
+    <rect x="767" y="3" width="176" height="58" fill="#19191C"/>
+    <rect x="764" y="0" width="176" height="58" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="764" y="0" width="176" height="10" fill="#EF4444"/>
+    <text x="852" y="33" text-anchor="middle" font-size="12" font-weight="700" fill="#19191C">LINUX</text>
+    <text x="852" y="48" text-anchor="middle" font-size="9" fill="#5A5A62">DESKTOP CLIENT</text>
+  </g>
+
+  <!-- Verification Instruction Strip -->
+  <g transform="translate(27, 138)">
+    <rect x="3" y="3" width="942" height="46" fill="#19191C"/>
+    <rect x="0" y="0" width="942" height="46" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="10" height="46" fill="#EF4444" stroke="#19191C" stroke-width="1.6"/>
+    <text x="24" y="19" font-family="'Space Mono', ui-monospace, monospace" font-size="10" font-weight="700" fill="#19191C">VERIFY BEFORE INSTALLING</text>
+    <text x="24" y="35" font-family="'Space Grotesk', sans-serif" font-size="11.2" fill="#5A5A62">Download exclusively from GitHub Releases and verify the SHA-256 checksum posted alongside each release tag.</text>
+  </g>
+</svg>

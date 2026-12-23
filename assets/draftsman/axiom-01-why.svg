@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="316" viewBox="0 0 1000 316">
+  <defs>
+    <pattern id="wmg" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E2DDD3" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="WMG" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#wmg)"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#CDC8BD" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="316" fill="#F6F4EE"/>
+  <rect x="0" y="0" width="1000" height="316" fill="url(#WMG)"/>
+  <rect x="1" y="1" width="998" height="314" fill="none" stroke="#19191C" stroke-width="2"/>
+
+  <!-- Section Title Plate -->
+  <rect x="31" y="23" width="220" height="28" fill="#19191C"/>
+  <rect x="27" y="19" width="220" height="28" fill="#4F46E5" stroke="#19191C" stroke-width="1.8"/>
+  <text x="40" y="37" font-family="'Space Mono', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#FAF8F5">
+    [01] WHY AXIOM
+  </text>
+  <rect x="255" y="19" width="12" height="28" fill="#FBBF24" stroke="#19191C" stroke-width="1.8"/>
+  <text x="970" y="37" text-anchor="end" font-family="'Space Mono', ui-monospace, monospace" font-size="10" letter-spacing="1" fill="#5A5A62">
+    SEC 01 // PRIVACY GUARANTEED BY DESIGN
+  </text>
+
+  <!-- Core Promise Banner -->
+  <rect x="31" y="65" width="942" height="58" fill="#19191C"/>
+  <rect x="27" y="61" width="942" height="58" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+  <rect x="27" y="61" width="10" height="58" fill="#FBBF24" stroke="#19191C" stroke-width="1.8"/>
+  <text x="52" y="84" font-family="'Space Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#4F46E5">
+    THE PROMISE
+  </text>
+  <text x="52" y="105" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#19191C">
+    Your files, filenames, notes &amp; photos are sealed on your own hardware <tspan font-weight="700">before upload</tspan> — remote servers see zero plaintext.
+  </text>
+
+  <!-- 2x2 Pillar Cards -->
+  <g transform="translate(27, 138)">
+    <rect x="4" y="4" width="461" height="72" fill="#19191C"/>
+    <rect x="0" y="0" width="461" height="72" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="144" height="24" fill="#4F46E5" stroke="#19191C" stroke-width="1.6"/>
+    <text x="12" y="16" font-family="'Space Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#FAF8F5">ZERO-KNOWLEDGE</text>
+    <text x="447" y="16" text-anchor="end" font-family="'Space Mono', ui-monospace, monospace" font-size="9.5" fill="#5A5A62">CORE-01</text>
+    <text x="14" y="44" font-family="'Space Grotesk', sans-serif" font-size="12.5" font-weight="700" fill="#19191C">Keys Stay Exclusively With You</text>
+    <text x="14" y="61" font-family="'Space Grotesk', sans-serif" font-size="11.3" fill="#5A5A62">Encryption &amp; decryption happen strictly on-device; servers hold opaque blobs.</text>
+  </g>
+
+  <g transform="translate(508, 138)">
+    <rect x="4" y="4" width="461" height="72" fill="#19191C"/>
+    <rect x="0" y="0" width="461" height="72" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="144" height="24" fill="#19191C"/>
+    <text x="12" y="16" font-family="'Space Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#FBBF24">HARDWARE TRUST</text>
+    <text x="447" y="16" text-anchor="end" font-family="'Space Mono', ui-monospace, monospace" font-size="9.5" fill="#5A5A62">CORE-02</text>
+    <text x="14" y="44" font-family="'Space Grotesk', sans-serif" font-size="12.5" font-weight="700" fill="#19191C">Device-Bound &amp; Multi-Device Modes</text>
+    <text x="14" y="61" font-family="'Space Grotesk', sans-serif" font-size="11.3" fill="#5A5A62">Protect keys using dedicated secure hardware with instant device revocation.</text>
+  </g>
+
+  <g transform="translate(27, 226)">
+    <rect x="4" y="4" width="461" height="72" fill="#19191C"/>
+    <rect x="0" y="0" width="461" height="72" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="144" height="24" fill="#FBBF24" stroke="#19191C" stroke-width="1.6"/>
+    <text x="12" y="16" font-family="'Space Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#19191C">MASSIVE VAULTS</text>
+    <text x="447" y="16" text-anchor="end" font-family="'Space Mono', ui-monospace, monospace" font-size="9.5" fill="#5A5A62">CORE-03</text>
+    <text x="14" y="44" font-family="'Space Grotesk', sans-serif" font-size="12.5" font-weight="700" fill="#19191C">Fast Gallery, Search &amp; Streaming</text>
+    <text x="14" y="61" font-family="'Space Grotesk', sans-serif" font-size="11.3" fill="#5A5A62">Smooth browsing, private video/audio/PDF playback &amp; background queues.</text>
+  </g>
+
+  <g transform="translate(508, 226)">
+    <rect x="4" y="4" width="461" height="72" fill="#19191C"/>
+    <rect x="0" y="0" width="461" height="72" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="144" height="24" fill="#EAE7E0" stroke="#19191C" stroke-width="1.6"/>
+    <circle cx="15" cy="12" r="3.5" fill="#EF4444"/>
+    <text x="24" y="16" font-family="'Space Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#19191C">DESIGN STUDIO</text>
+    <text x="447" y="16" text-anchor="end" font-family="'Space Mono', ui-monospace, monospace" font-size="9.5" fill="#5A5A62">CORE-04</text>
+    <text x="14" y="44" font-family="'Space Grotesk', sans-serif" font-size="12.5" font-weight="700" fill="#19191C">8 Distinct Handcrafted Themes</text>
+    <text x="14" y="61" font-family="'Space Grotesk', sans-serif" font-size="11.3" fill="#5A5A62">Switch instantly from Draftsman Axon to Material 3, Glass &amp; Cyber.</text>
+  </g>
+</svg>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="516" viewBox="0 0 1000 516">
+  <defs>
+    <pattern id="cmg" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E2DDD3" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="CMG" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#cmg)"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#CDC8BD" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="516" fill="#F6F4EE"/>
+  <rect x="0" y="0" width="1000" height="516" fill="url(#CMG)"/>
+  <rect x="1" y="1" width="998" height="514" fill="none" stroke="#19191C" stroke-width="2"/>
+
+  <!-- Section Title Plate -->
+  <rect x="31" y="23" width="330" height="28" fill="#19191C"/>
+  <rect x="27" y="19" width="330" height="28" fill="#FBBF24" stroke="#19191C" stroke-width="1.8"/>
+  <text x="40" y="37" font-family="'Space Mono', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.3" fill="#19191C">
+    [04] CAPABILITY MATRIX
+  </text>
+  <rect x="365" y="19" width="12" height="28" fill="#4F46E5" stroke="#19191C" stroke-width="1.8"/>
+  <text x="970" y="37" text-anchor="end" font-family="'Space Mono', ui-monospace, monospace" font-size="10" letter-spacing="1" fill="#5A5A62">
+    SEC 04 // SECURITY · CAPTURE · WORKFLOW
+  </text>
+
+  <!-- ═══ LEFT COLUMN: VAULT & KEY PROTECTION ═══ -->
+  <g transform="translate(27, 64)">
+    <rect x="5" y="5" width="461" height="426" fill="#19191C"/>
+    <rect x="0" y="0" width="461" height="426" fill="#FAF8F5" stroke="#19191C" stroke-width="2"/>
+    <rect x="0" y="0" width="461" height="36" fill="#19191C"/>
+    <circle cx="18" cy="18" r="4.5" fill="#EF4444"/>
+    <text x="31" y="22" font-family="'Space Mono', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FBBF24">
+      A // VAULT &amp; ACCESS PROTECTION
+    </text>
+
+    <g transform="translate(20, 56)" font-family="'Space Grotesk', 'Segoe UI', sans-serif">
+      <!-- Item 1 -->
+      <rect x="0" y="2" width="10" height="10" fill="#4F46E5" stroke="#19191C" stroke-width="1"/>
+      <text x="18" y="11" font-size="12.5" font-weight="700" fill="#19191C">3 Flexible Protection Levels</text>
+      <text x="18" y="28" font-size="11.1" fill="#5A5A62">Standard Vault (account-wide), Cross-Device Hardware Shield</text>
+      <text x="18" y="43" font-size="11.1" fill="#5A5A62">(multi-device sync), &amp; strict Device-Locked isolation mode.</text>
+      <line x1="0" y1="56" x2="421" y2="56" stroke="#E2DDD3" stroke-width="1"/>
+
+      <!-- Item 2 -->
+      <rect x="0" y="70" width="10" height="10" fill="#4F46E5" stroke="#19191C" stroke-width="1"/>
+      <text x="18" y="79" font-size="12.5" font-weight="700" fill="#19191C">Multi-Device Verification &amp; Revocation</text>
+      <text x="18" y="96" font-size="11.1" fill="#5A5A62">Manage authorized &amp; temporary devices, inspect login history,</text>
+      <text x="18" y="111" font-size="11.1" fill="#5A5A62">and revoke lost hardware instantly with zero stale access.</text>
+      <line x1="0" y1="124" x2="421" y2="124" stroke="#E2DDD3" stroke-width="1"/>
+
+      <!-- Item 3 -->
+      <rect x="0" y="138" width="10" height="10" fill="#FBBF24" stroke="#19191C" stroke-width="1"/>
+      <text x="18" y="147" font-size="12.5" font-weight="700" fill="#19191C">Recovery Center &amp; Key Hygiene</text>
+      <text x="18" y="164" font-size="11.1" fill="#5A5A62">Exportable recovery credentials, key regeneration, password</text>
+      <text x="18" y="179" font-size="11.1" fill="#5A5A62">updates, secret-key rotation &amp; instant account locking.</text>
+      <line x1="0" y1="192" x2="421" y2="192" stroke="#E2DDD3" stroke-width="1"/>
+
+      <!-- Item 4 -->
+      <rect x="0" y="206" width="10" height="10" fill="#EF4444" stroke="#19191C" stroke-width="1"/>
+      <text x="18" y="215" font-size="12.5" font-weight="700" fill="#19191C">Emergency Self-Destruct &amp; Secure Wipe</text>
+      <text x="18" y="232" font-size="11.1" fill="#5A5A62">Optional duress trigger for irreversible vault clearing, plus</text>
+      <text x="18" y="247" font-size="11.1" fill="#5A5A62">overwrite-based deletion of removed files &amp; temporary data.</text>
+      <line x1="0" y1="260" x2="421" y2="260" stroke="#E2DDD3" stroke-width="1"/>
+
+      <!-- Item 5 -->
+      <rect x="0" y="274" width="10" height="10" fill="#19191C"/>
+      <text x="18" y="283" font-size="12.5" font-weight="700" fill="#19191C">Screen, Session &amp; Launch Safeguards</text>
+      <text x="18" y="300" font-size="11.1" fill="#5A5A62">Biometric unlock, automatic lock on backgrounding, screenshot</text>
+      <text x="18" y="315" font-size="11.1" fill="#5A5A62">&amp; recording protection, hardened transport &amp; integrity checks.</text>
+    </g>
+
+    <!-- Bottom Tag -->
+    <rect x="20" y="382" width="421" height="28" fill="#F6F4EE" stroke="#19191C" stroke-width="1.2"/>
+    <text x="230.5" y="400" text-anchor="middle" font-family="'Space Mono', ui-monospace, monospace" font-size="9.2" font-weight="700" fill="#19191C">
+      BUILT FOR PERSONAL, LEGAL &amp; SENSITIVE ARCHIVES
+    </text>
+  </g>
+
+  <!-- ═══ RIGHT COLUMN: CAPTURE, MEDIA & WORKFLOW ═══ -->
+  <g transform="translate(508, 64)">
+    <rect x="5" y="5" width="461" height="426" fill="#19191C"/>
+    <rect x="0" y="0" width="461" height="426" fill="#FAF8F5" stroke="#19191C" stroke-width="2"/>
+    <rect x="0" y="0" width="461" height="36" fill="#4F46E5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="13" y="13" width="9" height="9" fill="#FBBF24" stroke="#19191C" stroke-width="1"/>
+    <text x="30" y="22" font-family="'Space Mono', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FAF8F5">
+      B // CAPTURE, MEDIA &amp; WORKFLOW
+    </text>
+
+    <g transform="translate(20, 56)" font-family="'Space Grotesk', 'Segoe UI', sans-serif">
+      <!-- Item 1 -->
+      <rect x="0" y="2" width="10" height="10" fill="#4F46E5" stroke="#19191C" stroke-width="1"/>
+      <text x="18" y="11" font-size="12.5" font-weight="700" fill="#19191C">Encrypted Camera &amp; Document Scanner</text>
+      <text x="18" y="28" font-size="11.1" fill="#5A5A62">Mobile &amp; desktop capture directly into your vault with smart</text>
+      <text x="18" y="43" font-size="11.1" fill="#5A5A62">edge detection, perspective warp &amp; multi-page PDF/ZIP export.</text>
+      <line x1="0" y1="56" x2="421" y2="56" stroke="#E2DDD3" stroke-width="1"/>
+
+      <!-- Item 2 -->
+      <rect x="0" y="70" width="10" height="10" fill="#4F46E5" stroke="#19191C" stroke-width="1"/>
+      <text x="18" y="79" font-size="12.5" font-weight="700" fill="#19191C">Built-In Private Media &amp; Doc Viewers</text>
+      <text x="18" y="96" font-size="11.1" fill="#5A5A62">Preview photos, videos, audio, PDFs &amp; markdown straight inside</text>
+      <text x="18" y="111" font-size="11.1" fill="#5A5A62">Axiom without scattering decrypted copies across your disk.</text>
+      <line x1="0" y1="124" x2="421" y2="124" stroke="#E2DDD3" stroke-width="1"/>
+
+      <!-- Item 3 -->
+      <rect x="0" y="138" width="10" height="10" fill="#FBBF24" stroke="#19191C" stroke-width="1"/>
+      <text x="18" y="147" font-size="12.5" font-weight="700" fill="#19191C">Smart Organization &amp; Global Search</text>
+      <text x="18" y="164" font-size="11.1" fill="#5A5A62">Custom categories, encrypted comments &amp; metadata, fast</text>
+      <text x="18" y="179" font-size="11.1" fill="#5A5A62">paginated global search &amp; batch rename/move/delete actions.</text>
+      <line x1="0" y1="192" x2="421" y2="192" stroke="#E2DDD3" stroke-width="1"/>
+
+      <!-- Item 4 -->
+      <rect x="0" y="206" width="10" height="10" fill="#19191C"/>
+      <text x="18" y="215" font-size="12.5" font-weight="700" fill="#19191C">Transfer Center &amp; Mode Conversion</text>
+      <text x="18" y="232" font-size="11.1" fill="#5A5A62">Live upload/download queues, pause &amp; resume, concurrency</text>
+      <text x="18" y="247" font-size="11.1" fill="#5A5A62">tuning, background sync &amp; in-app security level conversion.</text>
+      <line x1="0" y1="260" x2="421" y2="260" stroke="#E2DDD3" stroke-width="1"/>
+
+      <!-- Item 5 -->
+      <rect x="0" y="274" width="10" height="10" fill="#EAE7E0" stroke="#19191C" stroke-width="1"/>
+      <text x="18" y="283" font-size="12.5" font-weight="700" fill="#19191C">Native Desktop &amp; Mobile Ergonomics</text>
+      <text x="18" y="300" font-size="11.1" fill="#5A5A62">Drag-and-drop uploads, system tray, autostart, quick actions,</text>
+      <text x="18" y="315" font-size="11.1" fill="#5A5A62">OS share-sheet intake, notifications &amp; tunable haptic feedback.</text>
+    </g>
+
+    <!-- Bottom Tag -->
+    <rect x="20" y="382" width="421" height="28" fill="#EAE7E0" stroke="#19191C" stroke-width="1.2"/>
+    <text x="230.5" y="400" text-anchor="middle" font-family="'Space Mono', ui-monospace, monospace" font-size="9.2" font-weight="700" fill="#4F46E5">
+      ONE UNIFIED VAULT EXPERIENCE ON 5 PLATFORMS
+    </text>
+  </g>
+</svg>

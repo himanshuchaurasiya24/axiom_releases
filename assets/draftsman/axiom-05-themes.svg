@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="318" viewBox="0 0 1000 318">
+  <defs>
+    <pattern id="tmg" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E2DDD3" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="TMG" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#tmg)"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#CDC8BD" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="318" fill="#F6F4EE"/>
+  <rect x="0" y="0" width="1000" height="318" fill="url(#TMG)"/>
+  <rect x="1" y="1" width="998" height="316" fill="none" stroke="#19191C" stroke-width="2"/>
+
+  <!-- Section Title Plate -->
+  <rect x="31" y="23" width="368" height="28" fill="#19191C"/>
+  <rect x="27" y="19" width="368" height="28" fill="#19191C" stroke="#19191C" stroke-width="1.8"/>
+  <text x="40" y="37" font-family="'Space Mono', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.3" fill="#FAF8F5">
+    [05] 8 HANDCRAFTED VISUAL THEMES
+  </text>
+  <rect x="403" y="19" width="12" height="28" fill="#FBBF24" stroke="#19191C" stroke-width="1.8"/>
+  <text x="970" y="37" text-anchor="end" font-family="'Space Mono', ui-monospace, monospace" font-size="10" letter-spacing="1" fill="#5A5A62">
+    SEC 05 // LIVE ACCENT CUSTOMIZATION
+  </text>
+
+  <!-- 4x2 Theme Swatch Grid (each card 224x110, gap 15) -->
+  <!-- Row 1 -->
+  <g transform="translate(27, 64)">
+    <rect x="3" y="3" width="224" height="106" fill="#19191C"/>
+    <rect x="0" y="0" width="224" height="106" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="224" height="22" fill="#4F46E5" stroke="#19191C" stroke-width="1.4"/>
+    <text x="10" y="15" font-family="'Space Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#FAF8F5">01 · SIGNATURE</text>
+    <text x="12" y="42" font-family="'Space Grotesk', sans-serif" font-size="13.5" font-weight="800" fill="#19191C">Draftsman Axon</text>
+    <text x="12" y="58" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">Bone paper, ink lines, 0px CAD</text>
+    <text x="12" y="71" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">4 switchable accent palettes</text>
+    <g transform="translate(12, 82)">
+      <rect x="0" y="0" width="22" height="12" fill="#F6F4EE" stroke="#19191C" stroke-width="1"/>
+      <rect x="26" y="0" width="22" height="12" fill="#19191C"/>
+      <rect x="52" y="0" width="22" height="12" fill="#4F46E5" stroke="#19191C" stroke-width="1"/>
+      <rect x="78" y="0" width="22" height="12" fill="#FBBF24" stroke="#19191C" stroke-width="1"/>
+    </g>
+  </g>
+
+  <g transform="translate(266, 64)">
+    <rect x="3" y="3" width="224" height="106" fill="#19191C"/>
+    <rect x="0" y="0" width="224" height="106" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="224" height="22" fill="#EAE7E0" stroke="#19191C" stroke-width="1.4"/>
+    <text x="10" y="15" font-family="'Space Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#19191C">02 · TONAL LIGHT</text>
+    <text x="12" y="42" font-family="'Space Grotesk', sans-serif" font-size="13.5" font-weight="800" fill="#19191C">Material 3 Light</text>
+    <text x="12" y="58" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">Expressive pill controls &amp;</text>
+    <text x="12" y="71" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">adaptive seed color surfaces</text>
+    <g transform="translate(12, 82)">
+      <rect x="0" y="0" width="22" height="12" fill="#FFFFFF" stroke="#19191C" stroke-width="1"/>
+      <rect x="26" y="0" width="22" height="12" fill="#E0E7FF" stroke="#19191C" stroke-width="1"/>
+      <rect x="52" y="0" width="22" height="12" fill="#4F46E5" stroke="#19191C" stroke-width="1"/>
+      <rect x="78" y="0" width="22" height="12" fill="#0EA5E9" stroke="#19191C" stroke-width="1"/>
+    </g>
+  </g>
+
+  <g transform="translate(505, 64)">
+    <rect x="3" y="3" width="224" height="106" fill="#19191C"/>
+    <rect x="0" y="0" width="224" height="106" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="224" height="22" fill="#19191C"/>
+    <text x="10" y="15" font-family="'Space Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#FAF8F5">03 · TONAL DARK</text>
+    <text x="12" y="42" font-family="'Space Grotesk', sans-serif" font-size="13.5" font-weight="800" fill="#19191C">Material 3 Dark</text>
+    <text x="12" y="58" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">Deep tonal cards, squircle</text>
+    <text x="12" y="71" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">geometry &amp; balanced contrast</text>
+    <g transform="translate(12, 82)">
+      <rect x="0" y="0" width="22" height="12" fill="#0F172A"/>
+      <rect x="26" y="0" width="22" height="12" fill="#1E293B"/>
+      <rect x="52" y="0" width="22" height="12" fill="#818CF8"/>
+      <rect x="78" y="0" width="22" height="12" fill="#22D3EE"/>
+    </g>
+  </g>
+
+  <g transform="translate(744, 64)">
+    <rect x="3" y="3" width="224" height="106" fill="#19191C"/>
+    <rect x="0" y="0" width="224" height="106" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="224" height="22" fill="#0891B2" stroke="#19191C" stroke-width="1.4"/>
+    <text x="10" y="15" font-family="'Space Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#FAF8F5">04 · TRANSLUCENT</text>
+    <text x="12" y="42" font-family="'Space Grotesk', sans-serif" font-size="13.5" font-weight="800" fill="#19191C">Liquid Acrylic</text>
+    <text x="12" y="58" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">Frosted refractive glass &amp;</text>
+    <text x="12" y="71" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">luminous contour rims</text>
+    <g transform="translate(12, 82)">
+      <rect x="0" y="0" width="22" height="12" fill="#E0F2FE" stroke="#19191C" stroke-width="1"/>
+      <rect x="26" y="0" width="22" height="12" fill="#38BDF8" stroke="#19191C" stroke-width="1"/>
+      <rect x="52" y="0" width="22" height="12" fill="#0284C7"/>
+      <rect x="78" y="0" width="22" height="12" fill="#0F172A"/>
+    </g>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(27, 188)">
+    <rect x="3" y="3" width="224" height="106" fill="#19191C"/>
+    <rect x="0" y="0" width="224" height="106" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="224" height="22" fill="#7C3AED" stroke="#19191C" stroke-width="1.4"/>
+    <text x="10" y="15" font-family="'Space Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#FAF8F5">05 · GLASSMORPH</text>
+    <text x="12" y="42" font-family="'Space Grotesk', sans-serif" font-size="13.5" font-weight="800" fill="#19191C">Axiom Glass</text>
+    <text x="12" y="58" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">Deep slate glass with crisp</text>
+    <text x="12" y="71" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">cyan &amp; violet luminescence</text>
+    <g transform="translate(12, 82)">
+      <rect x="0" y="0" width="22" height="12" fill="#0B1120"/>
+      <rect x="26" y="0" width="22" height="12" fill="#22D3EE" stroke="#19191C" stroke-width="1"/>
+      <rect x="52" y="0" width="22" height="12" fill="#7C3AED"/>
+      <rect x="78" y="0" width="22" height="12" fill="#A855F7"/>
+    </g>
+  </g>
+
+  <g transform="translate(266, 188)">
+    <rect x="3" y="3" width="224" height="106" fill="#19191C"/>
+    <rect x="0" y="0" width="224" height="106" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="224" height="22" fill="#19191C"/>
+    <text x="10" y="15" font-family="'Space Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#22D3EE">06 · CYBERPUNK</text>
+    <text x="12" y="42" font-family="'Space Grotesk', sans-serif" font-size="13.5" font-weight="800" fill="#19191C">Neon Flux</text>
+    <text x="12" y="58" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">Void canvas, double neon rims</text>
+    <text x="12" y="71" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">&amp; sci-fi display typography</text>
+    <g transform="translate(12, 82)">
+      <rect x="0" y="0" width="22" height="12" fill="#05050A"/>
+      <rect x="26" y="0" width="22" height="12" fill="#00F5D4" stroke="#19191C" stroke-width="1"/>
+      <rect x="52" y="0" width="22" height="12" fill="#FF006E"/>
+      <rect x="78" y="0" width="22" height="12" fill="#8338EC"/>
+    </g>
+  </g>
+
+  <g transform="translate(505, 188)">
+    <rect x="3" y="3" width="224" height="106" fill="#19191C"/>
+    <rect x="0" y="0" width="224" height="106" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="224" height="22" fill="#19191C"/>
+    <text x="10" y="15" font-family="'Space Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#D4AF37">07 · EDITORIAL</text>
+    <text x="12" y="42" font-family="'Space Grotesk', sans-serif" font-size="13.5" font-weight="800" fill="#19191C">Obsidian Luxe</text>
+    <text x="12" y="58" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">Matte obsidian surfaces with</text>
+    <text x="12" y="71" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">hairline champagne gold trim</text>
+    <g transform="translate(12, 82)">
+      <rect x="0" y="0" width="22" height="12" fill="#0A0A0B"/>
+      <rect x="26" y="0" width="22" height="12" fill="#1A1A1D"/>
+      <rect x="52" y="0" width="22" height="12" fill="#D4AF37" stroke="#19191C" stroke-width="1"/>
+      <rect x="78" y="0" width="22" height="12" fill="#F3E5AB" stroke="#19191C" stroke-width="1"/>
+    </g>
+  </g>
+
+  <g transform="translate(744, 188)">
+    <rect x="3" y="3" width="224" height="106" fill="#19191C"/>
+    <rect x="0" y="0" width="224" height="106" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="224" height="22" fill="#FBBF24" stroke="#19191C" stroke-width="1.4"/>
+    <text x="10" y="15" font-family="'Space Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#19191C">08 · BRUTALIST CRT</text>
+    <text x="12" y="42" font-family="'Space Grotesk', sans-serif" font-size="13.5" font-weight="800" fill="#19191C">Retro Terminal</text>
+    <text x="12" y="58" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">Phosphor amber scanlines &amp;</text>
+    <text x="12" y="71" font-family="'Space Grotesk', sans-serif" font-size="10" fill="#5A5A62">crisp monospace 0px framing</text>
+    <g transform="translate(12, 82)">
+      <rect x="0" y="0" width="22" height="12" fill="#0C0A09"/>
+      <rect x="26" y="0" width="22" height="12" fill="#F59E0B" stroke="#19191C" stroke-width="1"/>
+      <rect x="52" y="0" width="22" height="12" fill="#FBBF24" stroke="#19191C" stroke-width="1"/>
+      <rect x="78" y="0" width="22" height="12" fill="#78350F"/>
+    </g>
+  </g>
+</svg>
