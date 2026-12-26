@@ -1,39 +1,44 @@
 <svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="aGradient" x1="100" y1="20" x2="100" y2="180" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#22d3ee" /> 
-      <stop offset="1" stop-color="#06b6d4" /> 
-    </linearGradient>
-    
-    <linearGradient id="techGradient" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#67e8f9" /> 
-      <stop offset="1" stop-color="#22d3ee" /> 
-    </linearGradient>
-    
-    <linearGradient id="shieldGradient" x1="100" y1="45" x2="100" y2="135" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#a855f7" /> 
-      <stop offset="1" stop-color="#7c3aed" /> 
-    </linearGradient>
-  </defs>
-  
-  <path d="M100 20 L170 180 H130 L100 110 L70 180 H30 L100 20 Z" fill="url(#aGradient)"/>
-  
-  <path d="M100 45 L130 75 C130 105 115 125 100 135 C85 125 70 105 70 75 L100 45 Z" fill="url(#shieldGradient)" fill-opacity="0.9"/>
-  
-  <circle cx="100" cy="85" r="10" fill="white"/>
-  <path d="M94 95 H106 L103 115 H97 L94 95 Z" fill="white"/>
-  
-  <path d="M100 20 L100 45" stroke="url(#techGradient)" stroke-width="2"/>
-  <circle cx="100" cy="20" r="3" fill="url(#techGradient)"/>
-  
-  <path d="M130 75 L155 135" stroke="url(#techGradient)" stroke-width="2"/>
-  <circle cx="130" cy="75" r="3" fill="url(#techGradient)"/>
-  <circle cx="155" cy="135" r="3" fill="url(#techGradient)"/>
-  
-  <path d="M70 75 L45 135" stroke="url(#techGradient)" stroke-width="2"/>
-  <circle cx="70" cy="75" r="3" fill="url(#techGradient)"/>
-  <circle cx="45" cy="135" r="3" fill="url(#techGradient)"/>
-  
-  <path d="M100 135 L100 160" stroke="url(#techGradient)" stroke-width="2"/>
-  <circle cx="100" cy="135" r="3" fill="url(#techGradient)"/>
+  <!-- Optical centering including +6,+6 hard offset shadow -->
+  <g transform="translate(-3 -2)">
+    <!-- Hard axonometric offset shadow (Draftsman Axon: 0 blur, ink black) -->
+    <path d="M106 26 L176 186 H136 L106 116 L76 186 H36 L106 26 Z" fill="#19191C"/>
+
+    <!-- Main architectural "A" frame (Electric Iris Blue + Charcoal Ink outline) -->
+    <path d="M100 20 L170 180 H130 L100 110 L70 180 H30 L100 20 Z"
+          fill="#4F46E5"
+          stroke="#19191C"
+          stroke-width="4.2"
+          stroke-linejoin="miter"/>
+
+    <!-- Architectural drafting center axis lines -->
+    <path d="M100 20 L100 46" stroke="#19191C" stroke-width="3.2" stroke-linecap="square"/>
+    <path d="M100 134 L100 162" stroke="#19191C" stroke-width="3.2" stroke-linecap="square"/>
+
+    <!-- Hard offset shadow for central shield -->
+    <path d="M104 49 L134 79 C134 109 119 129 104 139 C89 129 74 109 74 79 L104 49 Z" fill="#19191C"/>
+
+    <!-- Central Vault Shield (Highlighter Amber + Charcoal Ink outline) -->
+    <path d="M100 45 L130 75 C130 105 115 125 100 135 C85 125 70 105 70 75 L100 45 Z"
+          fill="#FBBF24"
+          stroke="#19191C"
+          stroke-width="3.8"
+          stroke-linejoin="miter"/>
+
+    <!-- Keyhole (Paper White + crisp ink outline) -->
+    <path d="M100 75 C94.5 75 90 79.5 90 85 C90 88.8 92.1 92.1 95.2 93.8 L92.8 115 H107.2 L104.8 93.8 C107.9 92.1 110 88.8 110 85 C110 79.5 105.5 75 100 75 Z"
+          fill="#FFFFFF"
+          stroke="#19191C"
+          stroke-width="3"
+          stroke-linejoin="miter"/>
+
+    <!-- Crisp technical registration nodes (exact symmetry on outer A legs) -->
+    <circle cx="100" cy="20" r="5.2" fill="#FBBF24" stroke="#19191C" stroke-width="2.6"/>
+    <circle cx="130" cy="75" r="4.8" fill="#FFFFFF" stroke="#19191C" stroke-width="2.6"/>
+    <circle cx="151" cy="136" r="4.6" fill="#FBBF24" stroke="#19191C" stroke-width="2.5"/>
+    <circle cx="70" cy="75" r="4.8" fill="#FFFFFF" stroke="#19191C" stroke-width="2.6"/>
+    <circle cx="49" cy="136" r="4.6" fill="#FBBF24" stroke="#19191C" stroke-width="2.5"/>
+    <circle cx="100" cy="135" r="4.6" fill="#FFFFFF" stroke="#19191C" stroke-width="2.5"/>
+    <circle cx="100" cy="162" r="4.2" fill="#FBBF24" stroke="#19191C" stroke-width="2.5"/>
+  </g>
 </svg>
